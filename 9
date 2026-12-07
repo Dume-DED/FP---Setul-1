@@ -1,0 +1,18 @@
+// Afisati toti divizorii numarului n >=0 
+Console.WriteLine("Introduceti un numar: ");
+string nrTxt = Console.ReadLine();
+int nr = int.Parse(nrTxt);
+if (nr == 0)
+{
+    Console.WriteLine("Numarul 0 nu are o multime finita de divizori.");
+}
+else
+{
+    for (int i = 1; i <= nr; i++)
+    {
+        if (nr % i == 0)
+        {
+            Console.WriteLine(i);
+        }
+    }
+}
