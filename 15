@@ -1,0 +1,43 @@
+// Se dau 3 numere. Sa se afiseze in ordine crescatoare. 
+Console.WriteLine("Introduceti primul numar: ");
+string aTxt = Console.ReadLine();
+Console.WriteLine("Introduceti al doilea numar: ");
+string bTxt = Console.ReadLine();
+Console.WriteLine("Introduceti al treilea numar: ");
+string cTxt = Console.ReadLine();
+int a = int.Parse(aTxt);
+int b = int.Parse(bTxt);
+int c = int.Parse(cTxt);
+if (a < b && a < c)
+{
+    if (b < c)
+    {
+        Console.WriteLine($"{a}, {b}, {c}");
+    }
+    else
+    {
+        Console.WriteLine($"{a}, {c}, {b}");
+    }
+}    
+else if(b < a && b < c)
+{
+    if (a < c)
+    {
+        Console.WriteLine($"{b}, {a}, {c}");
+    }
+    else
+    {
+        Console.WriteLine($"{b}, {c}, {a}");
+    }
+}
+else
+{
+    if (a < b)
+    {
+        Console.WriteLine($"{c}, {a}, {b}");
+    }
+    else
+    {
+        Console.WriteLine($"{c}, {b}, {a}");
+    }
+}
