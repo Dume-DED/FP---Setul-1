@@ -1,0 +1,19 @@
+// Afisati descompunerea in factori primi ai unui numar n.
+Console.Write("Introduceti un numar: ");
+int nr = int.Parse(Console.ReadLine());
+int d, p;string afisare = "";
+d = 2;
+while(nr !=1)
+{ if(nr % d == 0)
+    { p = 0;
+      while(nr % d == 0)
+        {
+            nr = nr / d;
+            p++;
+        }
+        afisare = afisare + d + "^" + p + " * ";
+    }
+    d++;
+}
+afisare = afisare.Remove(afisare.Length - 3);
+Console.WriteLine(afisare);
