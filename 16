@@ -1,0 +1,24 @@
+// Se dau 5 numere. Sa se afiseze in ordine crescatoare. (nu folositi tablouri)
+Console.WriteLine("Introduceti primul numar: ");
+string aTxt = Console.ReadLine();
+Console.WriteLine("Introduceti al doilea numar: ");
+string bTxt = Console.ReadLine();
+Console.WriteLine("Introduceti al treilea numar: ");
+string cTxt = Console.ReadLine();
+Console.WriteLine("Introduceti al patrulea numar: ");
+string dTxt = Console.ReadLine();
+Console.WriteLine("Introduceti al cincilea numar: ");
+string eTxt = Console.ReadLine();
+int a = int.Parse(aTxt);
+int b = int.Parse(bTxt);
+int c = int.Parse(cTxt);
+int d = int.Parse(dTxt);
+int e = int.Parse(eTxt);
+for (int i = 0; i < 4; i++)
+{
+    if (a > b) { int aux = a; a = b; b = aux; }
+    if (b > c) { int aux = b; b = c; c = aux; }
+    if (c > d) { int aux = c; c = d; d = aux; }
+    if (d > e) { int aux = d; d = e; e = aux; }
+}
+Console.WriteLine($"Numerele in ordine crescatoare sunt: {a}, {b}, {c}, {d}, {e}");
