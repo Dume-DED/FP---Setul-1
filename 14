@@ -1,0 +1,20 @@
+// Determianti daca un numar n este palindrom. 
+Console.WriteLine("Introduceti un numar: ");
+string nrTxt = Console.ReadLine();
+int nr = int.Parse(nrTxt);
+int temp = nr;int uc;
+int nrInvers = 0;
+while(temp > 0)
+{ 
+    uc = temp % 10;
+    nrInvers = nrInvers * 10 + uc;
+    temp = temp / 10;
+}
+if(nr == nrInvers)
+{
+    Console.WriteLine("Numarul este palindrom");
+}
+else
+{
+    Console.WriteLine("Numarul nu este palindrom");
+}
