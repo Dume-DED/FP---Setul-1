@@ -1,0 +1,11 @@
+// Afisati in ordine inversa cifrele unui numar n. 
+Console.WriteLine("Introduceti un numar: ");
+string inputTxt = Console.ReadLine();
+int input = int.Parse(inputTxt);
+do
+{
+    int cifra = input % 10;
+    Console.Write(cifra);
+    input = input / 10;
+}
+while (input > 0);
