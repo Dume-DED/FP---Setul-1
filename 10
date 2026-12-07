@@ -1,0 +1,21 @@
+// Test de primalitate: determinati daca un numar n este prim.
+int prim =1; 
+Console.WriteLine("Introduceti un numar: ");
+string nrTxt = Console.ReadLine();
+int nr = int.Parse(nrTxt);
+for (int i = 2; i <= Math.Sqrt(nr); i++)
+{
+    if (nr % i == 0)
+    {
+        prim = 0; // n nu este prim
+        break;
+    }
+}
+if (prim == 1)
+{
+    Console.WriteLine("Numarul este prim.");
+}
+else
+{
+    Console.WriteLine("Numarul nu este prim.");
+}
