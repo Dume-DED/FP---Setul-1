@@ -1,0 +1,16 @@
+//Determinati cate numere integi divizibile cu n se afla in intervalul [a, b]. 
+Console.WriteLine("Introduceti valoarea lui n: ");
+int n = int.Parse(Console.ReadLine());
+Console.WriteLine("Introduceti valoarea lui a: ");
+int a = int.Parse(Console.ReadLine());
+Console.WriteLine("Introduceti valoarea lui b: ");
+int b = int.Parse(Console.ReadLine());
+int nrDivizibile = 0;
+for (int i = a; i <= b; i++)
+{
+    if (i % n == 0)
+    {
+        nrDivizibile++;
+    }
+}
+Console.WriteLine($"Numarul de numere intregi divizibile cu {n} in intervalul [{a}, {b}] este: {nrDivizibile}");
