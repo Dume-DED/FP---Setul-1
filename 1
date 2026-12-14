@@ -5,8 +5,8 @@ string aTxt = Console.ReadLine();
 string bTxt = Console.ReadLine();
 Console.WriteLine("Rezolvarea ecuatiei este: ");
 // Presupunem ca a si b sunt numere intregi
-int a = int.Parse(aTxt);
-int b = int.Parse(bTxt);
+double a = double.Parse(aTxt);
+double b = double.Parse(bTxt);
 if (a == 0)
 { 
     if(b == 0)
@@ -20,5 +20,5 @@ if (a == 0)
 }
 else
 {
-    Console.Write($"x = {-b  / a}");
+    Console.Write($"x = {-b / a + 0.0}");
 }
