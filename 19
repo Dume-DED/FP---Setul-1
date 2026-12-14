@@ -1,0 +1,26 @@
+// Determinati daca un numar e format doar cu 2 cifre care se pot repeta. 
+Console.WriteLine("Introduceti un numar:");
+int nr = int.Parse(Console.ReadLine());
+int c1,c2;
+c1 = nr % 10; c2 = -1;
+nr = nr / 10;
+int ok = 1;
+while (nr > 0)
+{
+    if (c2 == -1 && c1 != nr % 10)
+    {
+        c2 = nr % 10;
+
+    }
+    else if (nr % 10 != c1 && nr % 10 != c2)
+    {
+        ok = 0;
+        break;
+
+    }
+    nr = nr / 10;
+}
+if(ok == 1)
+    Console.WriteLine("Numarul este format doar din 2 cifre care se pot repeta");
+else
+    Console.WriteLine("Numarul nu este format doar din 2 cifre care se pot repeta");
