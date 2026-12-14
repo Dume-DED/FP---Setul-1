@@ -20,7 +20,7 @@ while (nr > 0)
     }
     nr = nr / 10;
 }
-if(ok == 1 && c2=!-1)
+if(ok == 1 && c2!=-1)
     Console.WriteLine("Numarul este format doar din 2 cifre care se pot repeta");
 else
     Console.WriteLine("Numarul nu este format doar din 2 cifre care se pot repeta");
