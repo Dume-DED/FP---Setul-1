@@ -5,9 +5,9 @@ string aTxt = Console.ReadLine();
 string bTxt = Console.ReadLine();
 string cTxt = Console.ReadLine();
 // Presupunem ca a, b, c sunt numere intregi
-int a = int.Parse(aTxt);
-int b = int.Parse(bTxt);
-int c = int.Parse(cTxt);
+double a = double.Parse(aTxt);
+double b = double.Parse(bTxt);
+double c = double.Parse(cTxt);
 if (a == 0)
     if (b == 0)
     {
@@ -23,12 +23,12 @@ if (a == 0)
     else
     {
         Console.WriteLine("Ecuatia e de forma bx + c = 0 ,unde solutia este :");
-        Console.Write($"x= {-c / b}");
+        Console.Write($"x= {-c / b + 0.0}");
     }
 
 else
 {
-    float delta = b * b - 4 * a * c;
+    double delta = b * b - 4 * a * c;
     Console.WriteLine($"Delta = {delta}");
     if (delta < 0)
     {
@@ -37,7 +37,7 @@ else
     else if (delta == 0)
     {
         Console.WriteLine($"Ecuatia are o singura solutie: ");
-        Console.Write($"x = {-b / (2 * a)}");
+        Console.Write($"x = {-b / (2 * a) + 0.0}");
     }
     else
     {
