@@ -1,6 +1,11 @@
 // Afisati descompunerea in factori primi ai unui numar n.
 Console.Write("Introduceti un numar: ");
 int nr = int.Parse(Console.ReadLine());
+if (nr < 2)
+{
+    Console.WriteLine("Numarul nu are descompunere in factori primi.");
+    return;
+}
 int d, p;string afisare = "";
 d = 2;
 while(nr !=1)
