@@ -3,6 +3,7 @@ int prim =1;
 Console.WriteLine("Introduceti un numar: ");
 string nrTxt = Console.ReadLine();
 int nr = int.Parse(nrTxt);
+if (nr < 2) prim = 0;
 for (int i = 2; i <= Math.Sqrt(nr); i++)
 {
     if (nr % i == 0)
