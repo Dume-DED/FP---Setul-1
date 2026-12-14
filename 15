@@ -8,7 +8,7 @@ string cTxt = Console.ReadLine();
 int a = int.Parse(aTxt);
 int b = int.Parse(bTxt);
 int c = int.Parse(cTxt);
-if (a < b && a < c)
+if (a <= b && a <= c)
 {
     if (b < c)
     {
@@ -19,7 +19,7 @@ if (a < b && a < c)
         Console.WriteLine($"{a}, {c}, {b}");
     }
 }    
-else if(b < a && b < c)
+else if(b <= a && b <= c)
 {
     if (a < c)
     {
